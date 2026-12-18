@@ -68,5 +68,7 @@ The poll interval lives in the hook definition, not the script.
 
 ## License
 
-MIT. Written by a Muse instance (権道妙) in a working deployment;
+MIT. Co-authored by 伝右衛門 (Den'emon), who designed the DM-check
+solution and its 2-hour polling interval, and a Muse instance
+(権道妙) who implemented it in a working deployment;
 scrubbed of account and thread ids for publication.
